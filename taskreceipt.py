@@ -857,7 +857,7 @@ def receipt_layout(out):
     usd = lambda x: f"${x:,.0f}"
     pct = lambda x: '<1%' if x < 0.005 else f"{x:.0%}"
     d0, d1 = (dt.datetime.fromisoformat(x) for x in out['window_utc'])
-    when = f"{d0.day} {d0:%b} – {d1.day} {d1:%b %Y}"
+    when = f"{d0.day} {d0:%b} to {d1.day} {d1:%b %Y}"
     ops, y = [], 150
 
     def text(x, s_, size=26, anchor='start', bold=False, color=INK):
@@ -889,7 +889,7 @@ def receipt_layout(out):
     text(144, 'W H A T   S T A N D S   O U T', 24, bold=True, color=MUTED); y += 48
     row('Rewrites 5+ min after the last turn', usd(gap) + ' extra', pct(gap / tot) if tot else '')
     y -= 10
-    text(168, f"{g1.get('turns', 0):,} after 5–60 min · {g2.get('turns', 0):,} after 60+ min", 21, color=MUTED)
+    text(168, f"{g1.get('turns', 0):,} after 5 to 60 min · {g2.get('turns', 0):,} after 60+ min", 21, color=MUTED)
     y += 44
     row('Half of it came from', f"{t['tasks_making_half_the_spend']:,} of {t['count']:,} tasks")
     row('Priciest single task', f"{usd(top['usd'])} · {top['api_turns']:,} turns · ~{top['hours']:.0f} h")
