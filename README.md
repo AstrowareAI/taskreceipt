@@ -5,12 +5,12 @@ What your Claude Code tasks cost at API list price, from your own local logs. Re
 ![Receipt: 2 months of my Claude Code logs at API list price](receipt.png)
 
 ```bash
-python3 taskreceipt.py --image
+curl -fsSLO https://raw.githubusercontent.com/AstrowareAI/taskreceipt/main/taskreceipt.py && python3 taskreceipt.py --image
 ```
 
-That prints your totals and saves your own receipt image. One Python file, nothing to install. It never changes your logs and never goes online.
+That downloads one Python file, prints your totals and saves your own receipt image. Nothing to install. The script never changes your logs and never goes online.
 
-**Run it on your logs and post your receipt on X with @xnavkum. I'll repost the most surprising one.**
+**Run it and post your receipt where you found this, or on X with @xnavkum. I'll repost the most surprising one. If it helped, a star helps others find it.**
 
 ## What it showed me
 
